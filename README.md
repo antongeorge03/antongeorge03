@@ -1,7 +1,7 @@
 <p>
-<img src="assets/anton.webp" width="20%" align="middle" alt="Portrait of Anton George">&nbsp;&nbsp;<picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="75%" align="middle" alt="Anton George, software and AI engineer. Animated drawing: a gateway sends requests to three servers, and when one goes down the other two take its traffic.">
+  <img src="assets/header-light.svg" width="100%" alt="Anton George, software and AI engineer. Animated drawing: a gateway sends requests to three servers, and when one goes down the other two take its traffic.">
 </picture>
 </p>
 
