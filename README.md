@@ -13,24 +13,16 @@ I'm a master's student in computer science at the University of Southern Califor
 
 ## Projects
 
-Every number here was measured, and each README says how.
+Click a card to see the code. Each of my project READMEs explains how its result was measured, and PagerPilot was built by a team of two.
 
-**[PagerPilot](https://github.com/garima-16/pagerpilot)** finds why a service broke, proposes a fix, asks a human, applies it and checks that it worked. It resolved **45 of 45** injected incidents with no wrong actions. Team of two; I built the Commander agent.<br>
-`Python` `LangGraph` `A2A` `Cloud Run`
-
-**[RelayLM](https://github.com/antongeorge03/relaylm)** puts one reliable, OpenAI-compatible address in front of several LLM servers. With one of three simulated servers running 10x slower, smarter routing cut p99 latency from **2.4 s to 250 ms**.<br>
-`Go` `gRPC` `Redis` `Prometheus`
-
-**[DocuMind](https://github.com/antongeorge03/documind)** answers questions about your documents, and only when it can quote its source. It gave **57% fewer** wrong or made-up answers than a standard one-prompt setup on 200 questions.<br>
-`Python` `FastAPI` `FAISS` `React`
-
-**[AccessPath](https://github.com/antongeorge03/accesspath)** plans walking routes a wheelchair can use, avoiding stairs and broken elevators. Its A* search matched Dijkstra's route cost on all 200 test trips and ran **4.7x faster**.<br>
-`Python` `PostGIS` `AWS Lambda` `React Native`
-
-**[DistributeQ](https://github.com/antongeorge03/distributeq)** runs background jobs and keeps them when a worker or Redis dies. I killed one of its two workers mid-run and **all 2,000 jobs** still finished.<br>
-`Python` `PostgreSQL` `Redis` `Docker`
-
-**Open source:** I found and reported a bug in [TraceRoot](https://github.com/traceroot-ai/traceroot)'s SQL gateway, and my [fix](https://github.com/traceroot-ai/traceroot/pull/4581) is in review.
+<p>
+<a href="https://github.com/garima-16/pagerpilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pagerpilot-dark.svg"><img src="assets/pagerpilot-light.svg" width="390" align="top" alt="PagerPilot: finds why a service broke, proposes a fix, asks a human, then applies and checks it. Resolved 45 of 45 test incidents."></picture></a>
+<a href="https://github.com/antongeorge03/relaylm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/relaylm-dark.svg"><img src="assets/relaylm-light.svg" width="390" align="top" alt="RelayLM: one reliable address in front of several LLM servers. Cut p99 latency from 2.4 s to 250 ms with one slow server."></picture></a>
+<a href="https://github.com/antongeorge03/documind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/documind-dark.svg"><img src="assets/documind-light.svg" width="390" align="top" alt="DocuMind: answers questions about your documents only when it can quote its source. 57% fewer wrong or made-up answers."></picture></a>
+<a href="https://github.com/antongeorge03/accesspath"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/accesspath-dark.svg"><img src="assets/accesspath-light.svg" width="390" align="top" alt="AccessPath: walking routes a wheelchair can use. Same route cost as Dijkstra, 4.7x faster."></picture></a>
+<a href="https://github.com/antongeorge03/distributeq"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/distributeq-dark.svg"><img src="assets/distributeq-light.svg" width="390" align="top" alt="DistributeQ: a job queue that keeps every job when a worker or Redis dies. 2,000 of 2,000 jobs finished after a worker was killed."></picture></a>
+<a href="https://github.com/traceroot-ai/traceroot/pull/4581"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/traceroot-dark.svg"><img src="assets/traceroot-light.svg" width="390" align="top" alt="TraceRoot: open source fix for a SQL function that was wrongly refused. Pull request 4581."></picture></a>
+</p>
 
 ## Experience
 
@@ -43,10 +35,11 @@ Every number here was measured, and each README says how.
 - **M.S. Computer Science, University of Southern California**, expected May 2027. GPA 3.83/4. Belonging Senator, Viterbi Graduate Student Association.
 - **B.E. Computer Engineering, University of Mumbai**, 2025. CGPA 8.88/10.
 
-## Tools I use
+## Skills
 
-- **Languages:** Python, TypeScript, JavaScript, Java, C++, Go, SQL
-- **Backend and data:** FastAPI, Spring Boot, Node.js, gRPC, Kafka, Spark, PostgreSQL, Redis, MongoDB
-- **AI:** LangGraph, LangChain, RAG, MCP, A2A, PyTorch, FAISS, LLM evaluation
-- **Cloud:** AWS, Google Cloud Run, Azure, Docker, Kubernetes, Terraform, GitHub Actions
-- **Frontend:** React, React Native, D3.js
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="390" align="top" alt="Languages: Python (strong), TypeScript / JavaScript (strong), Java (comfortable), C++ (comfortable), SQL (comfortable), Go (learning)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="390" align="top" alt="Tools: FastAPI and APIs (strong), AI agents and RAG (strong), React (strong), Docker and cloud (strong), Kubernetes (comfortable), Kafka and Spark (comfortable), PyTorch (comfortable), Terraform (learning)"></picture>
+</p>
+
+**Also used:** Spring Boot, Node.js, gRPC, PostgreSQL, Redis, MongoDB, LangChain, MCP, A2A, FAISS, Azure, GitHub Actions, React Native, D3.js
